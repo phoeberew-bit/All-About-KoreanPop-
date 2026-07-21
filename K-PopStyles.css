@@ -1,0 +1,68 @@
+#pageTitle {
+	color: #3e72f7;
+	text-align: center;
+	background-color: #fa8eec;
+	padding: 15px;
+}
+
+h2 {
+	color: #3e72f7;
+	text-align: center;
+	background-color: #fa8eec;
+	padding: 15px;
+}
+
+.sectionArmy {
+	color: #6c03ff;
+	text-align: center;
+	background-color: #bf97f7;
+	border: 20px solid #4b05ad;
+	padding: 15px;
+	margin: 20px;
+	
+}
+
+.sectionStay {
+	color: red;
+	text-align: center;
+	background-color: black;
+	border: 20px solid #95939a;
+	padding: 15px;
+	margin: 20px;
+	}
+
+.sectionAtiny {
+	color: black;
+	text-align: center;
+	background-color: #F66F08;
+	border: 20px solid white;
+	padding: 15px;
+	margin: 20px;
+	
+}
+
+.sectionAtiny a {
+color: #434a6a;
+text-decoration: none;
+}
+
+
+.sectionCarat {
+	color: #90afb8;
+	text-align: center;
+	background-color: #FFAB91;
+	border: 20px solid #2a7281;
+	padding: 15px;
+	margin: 20px;
+	
+}
+
+.sectionEngens {
+	color: black;
+	text-align: center;
+	background-color: #045c8c;
+	border: 20px solid #780606;
+	padding: 15px;
+	margin: 20px;
+}
+
